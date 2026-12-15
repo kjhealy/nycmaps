@@ -1,7 +1,7 @@
 
 <!-- README.md is generated from README.Rmd. Please edit that file -->
 
-# nycmaps <img src="man/figures/nycmaps.png" align="right" width="360">
+# nycmaps <img src="man/figures/nycmaps.png" align="right" width="224">
 
 <!-- badges: start -->
 

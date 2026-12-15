@@ -5,6 +5,10 @@ authors:
 url: https://kjhealy.github.io/nycmaps/
 template:
   bootstrap: 5
+  opengraph:
+    image:
+      src: man/figures/nycmaps.png
+      alt: "nycmaps hex logo: a grey line map of New York City's boundaries inside an orange border."
   bslib:
     base_font: {google: "IBM Plex Sans"}
     heading_font: {google: "IBM Plex Sans"}
