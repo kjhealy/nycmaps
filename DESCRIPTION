@@ -9,7 +9,7 @@ License: MIT + file LICENSE
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
 Depends:
-    R (>= 3.5)
+    R (>= 4.1.0)
 Suggests:
     terra (>= 1.7.0),
     testthat (>= 3.0.0),
